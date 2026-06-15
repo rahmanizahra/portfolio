@@ -8,6 +8,7 @@ const links = {
   linkedin: 'https://www.linkedin.com/in/zahra-rahmani-63a58b85/',
   upwork: 'https://www.upwork.com/freelancers/~017ea20fbe6855c413',
   movieAtlas: 'https://moviesatlas.netlify.app/',
+  dashboardUi: 'https://dashboarduidemo.netlify.app/',
 };
 
 const skills = [
@@ -48,12 +49,12 @@ const projects = [
   },
   {
     title: 'Dashboard UI',
-    type: 'Coming Soon',
+    type: 'React Analytics Dashboard',
     description:
-      'A clean analytics dashboard case study will be added here to show charts, tables, filters, and admin-style workflows.',
-    stack: ['React', 'TypeScript', 'Charts', 'Tables'],
-    status: 'Planned case study',
-    href: '#contact',
+      'A polished dashboard UI with analytics cards, chart-focused layouts, data tables, filters, and responsive admin-style workflows.',
+    stack: ['React', 'TypeScript', 'Charts', 'Tables', 'Responsive UI'],
+    status: 'Completed project',
+    href: links.dashboardUi,
   },
   {
     title: 'E-commerce Frontend',
