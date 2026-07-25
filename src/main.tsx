@@ -9,6 +9,7 @@ const links = {
   upwork: 'https://www.upwork.com/freelancers/~017ea20fbe6855c413',
   movieAtlas: 'https://moviesatlas.netlify.app/',
   dashboardUi: 'https://dashboarduidemo.netlify.app/',
+  ecommerceSkincare: 'https://e-commerce-skincare.netlify.app/',
 };
 
 const skills = [
@@ -40,6 +41,7 @@ const services = [
 const projects = [
   {
     title: 'MovieAtlas',
+    image: '/movie-atlas.png',
     type: 'React Movie Discovery App',
     description:
       'A production-style movie discovery app with search, movie details, favorites, recently viewed items, localization support, API integration, and component tests.',
@@ -49,6 +51,7 @@ const projects = [
   },
   {
     title: 'Dashboard UI',
+    image: '/dashboard-ui.png',
     type: 'React Analytics Dashboard',
     description:
       'A polished dashboard UI with analytics cards, chart-focused layouts, data tables, filters, and responsive admin-style workflows.',
@@ -57,13 +60,14 @@ const projects = [
     href: links.dashboardUi,
   },
   {
-    title: 'E-commerce Frontend',
-    type: 'Coming Soon',
+    title: 'E-commerce for Skin Care',
+    image: '/ecommerce-skincare.png',
+    type: 'React E-commerce Store',
     description:
-      'A shopping experience case study will be added here to demonstrate product grids, cart flows, checkout UI, and responsive UX.',
-    stack: ['React', 'Cart UI', 'API', 'Responsive UX'],
-    status: 'Planned case study',
-    href: '#contact',
+      'A fully responsive e-commerce storefront for a skin care brand, featuring product browsing, cart flows, checkout UI, and a clean, modern shopping experience.',
+    stack: ['React', 'TypeScript', 'Cart UI', 'API', 'Responsive UX'],
+    status: 'Completed project',
+    href: links.ecommerceSkincare,
   },
 ];
 
@@ -139,6 +143,7 @@ function App() {
         <div className="project-grid">
           {projects.map((project) => (
             <article className="project-card" key={project.title}>
+              <img src={project.image} alt={`${project.title} screenshot`} />
               <div className="project-topline">
                 <span>{project.status}</span>
                 <BriefcaseBusiness size={18} aria-hidden="true" />
