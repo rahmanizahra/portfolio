@@ -102,34 +102,12 @@ nav a:hover {
   min-width: 0;
 }
 
-.hero-photo-card {
-  position: relative;
+.hero-photo {
   width: min(100%, 360px);
   justify-self: end;
-  border: 1px solid var(--line);
-  border-radius: 36px;
-  background:
-    linear-gradient(145deg, rgba(248, 250, 252, 0.12), rgba(129, 140, 248, 0.08)),
-    var(--card);
-  box-shadow: 0 32px 90px rgba(0, 0, 0, 0.34);
-  overflow: hidden;
-}
-
-.hero-photo-card::before {
-  content: "";
-  display: block;
-  padding-top: 122%;
-}
-
-.hero-photo-card img {
-  position: absolute;
-  inset: 12px;
-  width: calc(100% - 24px);
-  height: calc(100% - 24px);
-  border-radius: 28px;
+  border-radius: 50%;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: center;
-  filter: saturate(0.92) contrast(1.05);
 }
 
 .eyebrow,
@@ -431,9 +409,9 @@ h3 {
     padding: 64px 0 72px;
   }
 
-  .hero-photo-card {
+  .hero-photo {
     order: -1;
-    width: min(100%, 320px);
+    width: min(100%, 240px);
     justify-self: start;
   }
 

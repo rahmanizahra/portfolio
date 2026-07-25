@@ -111,9 +111,7 @@ function App() {
             <span>Remote-ready</span>
           </div>
         </div>
-        <div className="hero-photo-card" aria-label="Portrait of Zahra Rahmani">
-          <img src="/zahra.png" alt="Zahra Rahmani" />
-        </div>
+        <img className="hero-photo" src="/zahra.png" alt="Zahra Rahmani" />
       </section>
 
       <section className="section split">
