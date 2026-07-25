@@ -136,8 +136,7 @@ function App() {
           <p className="section-label">Selected Work</p>
           <h2>Projects and case studies</h2>
           <p>
-            This portfolio is designed to grow. MovieAtlas is featured now, with additional client-style case studies
-            ready to add as new projects are completed.
+            Real projects, real code — each one built to solve a specific business need.
           </p>
         </div>
         <div className="project-grid">
